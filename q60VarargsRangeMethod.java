@@ -18,3 +18,6 @@ public class q60VarargsRangeMethod {
         return max - min;
     }
 }
+// Range of (15, 42): 27
+// Range of (88, 12, 95, 40, 67): 83
+// Range of single value (50): 0
