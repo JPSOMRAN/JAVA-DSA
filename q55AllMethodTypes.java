@@ -77,3 +77,12 @@ public class q55AllMethodTypes {
         return (n % 10) + sumDigitsRecursive(n / 10);
     }
 }
+// === JAVA METHOD TYPES ===
+// 2^5 = 32
+// 19 is Prime
+// Square Area (side=4): 16
+// Rectangle Area (4x6): 24
+// Sum of 2 args: 30
+// Sum of 4 args: 50
+// Hypotenuse of 3 & 4: 5.0
+// Sum of digits of 472 (recursive): 13
