@@ -25,3 +25,7 @@ public class q57AutomorphicNumberMethod {
         return (square % divisor) == n;
     }
 }
+// 5 is Automorphic?  true
+// 25 is Automorphic? true
+// 76 is Automorphic? true
+// 12 is Automorphic? false
