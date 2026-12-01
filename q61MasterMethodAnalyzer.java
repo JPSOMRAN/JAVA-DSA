@@ -83,3 +83,14 @@ public class q61MasterMethodAnalyzer {
         return n == reverseNumber(n);
     }
 }
+
+// =================================
+//      MASTER METHODS REVISION
+// =================================
+// Score 84 is valid.
+// After tryResetScore(), rawScore in main is still: 84
+// With +6 flat bonus: 90
+// With +10% bonus: 92.4
+// Average of 3 exams: 85.00
+// Average of 5 exams: 81.00
+// Is Roll No 12321 a Palindrome? true
