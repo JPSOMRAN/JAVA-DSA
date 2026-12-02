@@ -77,6 +77,8 @@ public class q55AllMethodTypes {
         return (n % 10) + sumDigitsRecursive(n / 10);
     }
 }
+
+
 // === JAVA METHOD TYPES ===
 // 2^5 = 32
 // 19 is Prime
