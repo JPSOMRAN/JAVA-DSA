@@ -24,6 +24,8 @@ public class q56HarshadNumberMethod {
         return (n % digitSum) == 0;
     }
 }
+
+
 // 18 is a Harshad Number.
 // 21 is a Harshad Number.
 // 19 is NOT a Harshad Number.
