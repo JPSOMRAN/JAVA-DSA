@@ -18,6 +18,7 @@ public class q50MoveZerosTwoPointer {
                 nums[insertPos] = nums[i];
                 nums[i] = temp;
                 insertPos++;
+                
             }
         }
     }
