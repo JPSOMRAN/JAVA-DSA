@@ -4,6 +4,7 @@ public class q52BinarySearch {
 
         System.out.println("Index of 31: " + binarySearch(sorted, 31));
         System.out.println("Index of 20: " + binarySearch(sorted, 20));
+        
     }
 
     public static int binarySearch(int[] arr, int target) {
