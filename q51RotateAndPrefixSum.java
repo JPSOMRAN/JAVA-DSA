@@ -44,5 +44,6 @@ public class q51RotateAndPrefixSum {
     public static int rangeSum(int[] prefix, int left, int right) {
         if (left == 0) return prefix[right];
         return prefix[right] - prefix[left - 1];
+        
     }
 }
