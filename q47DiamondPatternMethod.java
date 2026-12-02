@@ -23,5 +23,6 @@ public class q47DiamondPatternMethod {
             System.out.print("*");
         }
         System.out.println();
+        
     }
 }
