@@ -31,5 +31,6 @@ public class q46FibonacciGcdLcm {
 
     public static int findLCM(int a, int b) {
         return (a / findGCD(a, b)) * b; // Divide first to prevent integer overflow
+    
     }
 }
