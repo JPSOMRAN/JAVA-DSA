@@ -26,6 +26,8 @@ public class q58PascalsTriangleMethod {
         return result;
     }
 }
+
+
 //     1 
 //    1 1 
 //   1 2 1 
