@@ -33,5 +33,6 @@ public class q48PalPrimeChecker {
     // Method calling other methods
     public static boolean isPalPrime(int n) {
         return isPalindrome(n) && isPrime(n);
+        
     }
 }
