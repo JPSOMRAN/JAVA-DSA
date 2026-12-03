@@ -33,4 +33,18 @@ public class q682DArrayInput {
     }
 }
 /*
+Enter number of rows: 2
+Enter number of columns: 3
+Enter 6 numbers:
+Element [0][0]: 10
+Element [0][1]: 20
+Element [0][2]: 30
+Element [1][0]: 40
+Element [1][1]: 50
+Element [1][2]: 60
+
+Your Matrix:
+10	20	30	
+40	50	60	
+
  */
