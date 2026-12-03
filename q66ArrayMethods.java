@@ -50,3 +50,5 @@ public class q66ArrayMethods {
         return (double) sum / arr.length; // Typecasting avoids integer division!
     }
 }
+
+/* */
