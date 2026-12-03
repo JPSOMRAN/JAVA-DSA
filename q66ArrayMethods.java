@@ -51,4 +51,8 @@ public class q66ArrayMethods {
     }
 }
 
-/* */
+/*Total Marks: 426
+Highest Mark: 92
+Lowest Mark: 78
+Average Mark: 85.2
+ */
