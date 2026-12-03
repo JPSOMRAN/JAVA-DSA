@@ -29,4 +29,7 @@ public class q69ClassesAndObjects {
     }
 }
 /*
+Student Name: Aarav | Marks: 92
+Student Name: Ananya | Marks: 88
+
  */
