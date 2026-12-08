@@ -33,6 +33,7 @@ public class q682DArrayInput {
     }
 }
 /*
+
 Enter number of rows: 2
 Enter number of columns: 3
 Enter 6 numbers:
