@@ -1,5 +1,6 @@
 public class q66ArrayMethod {
     public static void main(String[] args) {
+
         int[] marks = {90, 85, 78, 92, 81};
 
         int total = calculateSum(marks);
@@ -22,6 +23,7 @@ public class q66ArrayMethod {
         return sum;
     }
 
+    
     // 2. Largest element
     static int findMax(int[] arr) {
         int max = arr[0];
