@@ -1,6 +1,7 @@
 import java.util.Scanner;
 
 public class q62Typecast {
+    
     public static void main(String[] args) {
         try (Scanner obj = new Scanner(System.in)) {
             char ch = 'b';
