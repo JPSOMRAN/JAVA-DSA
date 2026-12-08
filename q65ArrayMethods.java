@@ -30,6 +30,7 @@ public class q65ArrayMethods {
         return max;
     }
 }
+
 /*Total Marks: 426
 Highest Mark: 92
 */
