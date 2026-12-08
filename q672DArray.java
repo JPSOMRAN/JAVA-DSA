@@ -22,6 +22,7 @@ public class q672DArray {
         }
     }
 }
+
 /*
 Student 1: 85 90 78 | Total: 253
 Student 2: 92 88 95 | Total: 275
