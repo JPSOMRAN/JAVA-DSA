@@ -14,6 +14,7 @@ public class q66ArrayMethod {
         System.out.println("Average Mark: " + average);
     }
 
+    
     // 1. Sum of all elements
     static int calculateSum(int[] arr) {
         int sum = 0;
