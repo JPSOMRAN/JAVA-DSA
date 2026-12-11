@@ -12,6 +12,7 @@ public class q62Typecast {
             
             int y = obj.next().charAt(0); // Implicit typecast ('a' -> 97)
             System.out.println(y);        // Prints: 97
+            
         } // obj.close() is called automatically here
     }
 }
