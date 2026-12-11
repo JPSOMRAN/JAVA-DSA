@@ -32,6 +32,7 @@ public class q682DArrayInput {
         }
     }
 }
+
 /*
 
 Enter number of rows: 2
