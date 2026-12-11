@@ -9,6 +9,7 @@ public class q64Methods {
         System.out.println("Happy Birthday dear " + name + "!");
         System.out.println("You are " + age + " years old!");
         System.out.println("Happy Birthday to you!\n");
+        
     }
 }
 
