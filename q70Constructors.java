@@ -10,6 +10,7 @@ class Student {
 
     void displayDetails() {
         System.out.println("Student Name: " + name + " | Marks: " + marks);
+        
     }
     
 }
