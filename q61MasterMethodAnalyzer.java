@@ -81,6 +81,7 @@ public class q61MasterMethodAnalyzer {
     public static boolean isPalindrome(int n) {
         if (n < 0) return false; // Guard clause
         return n == reverseNumber(n);
+    
     }
     
 }
