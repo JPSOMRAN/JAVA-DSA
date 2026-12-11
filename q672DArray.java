@@ -19,6 +19,7 @@ public class q672DArray {
             }
 
             System.out.println("| Total: " + rowSum);
+            
         }
     }
 }
