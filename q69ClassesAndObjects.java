@@ -26,6 +26,7 @@ public class q69ClassesAndObjects {
         // Call the method on each object
         s1.displayDetails();
         s2.displayDetails();
+        
     }
 }
 
